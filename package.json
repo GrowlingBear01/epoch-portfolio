@@ -1,0 +1,10 @@
+{
+  "name": "epoch-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local, dependency-free portfolio website with editable content.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
