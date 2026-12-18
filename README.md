@@ -4,7 +4,7 @@ A responsive personal portfolio with a dark technical look. It uses plain HTML, 
 
 The live site is **https://nishant-portfolio-indol.vercel.app/**.
 
-The site is in the GitHub repo `GrowlingBear01/epoch-portfolio`. Vercel deploys every push to `main` by itself.
+The site is in the GitHub repo `GrowlingBear01/epoch-portfolio`. Every push to `main` deploys the site with Vercel by itself.
 
 ## Update your resume
 
