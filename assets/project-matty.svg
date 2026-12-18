@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Matty Design Tool project visual</title>
+  <desc id="desc">Abstract design-editor window with a selected orange circle, acid star and bold typography.</desc>
+  <rect width="1200" height="900" fill="#2C4BFF"/>
+  <g stroke="#F4F0E6" stroke-width="2" opacity=".16">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200M0 750H1200"/>
+    <path d="M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900M900 0V900M1050 0V900"/>
+  </g>
+  <rect x="64" y="58" width="400" height="46" fill="#11100D"/>
+  <text x="82" y="87" font-family="Courier New, monospace" font-size="19" font-weight="700" letter-spacing="2.5" fill="#D8FF3E">MATTY / DESIGN EDITOR</text>
+  <text x="60" y="225" font-family="Arial Black, Helvetica, sans-serif" font-size="156" font-weight="900" letter-spacing="-9" fill="#F4F0E6">MATTY</text>
+  <g transform="translate(1030 150) rotate(12)">
+    <path d="M0 -58 L15 -15 L58 0 L15 15 L0 58 L-15 15 L-58 0 L-15 -15 Z" fill="#FF5A1F" stroke="#11100D" stroke-width="5"/>
+  </g>
+  <rect x="316" y="292" width="780" height="480" fill="#11100D"/>
+  <rect x="300" y="276" width="780" height="480" fill="#F4F0E6" stroke="#11100D" stroke-width="8"/>
+  <rect x="300" y="276" width="780" height="50" fill="#11100D"/>
+  <circle cx="330" cy="301" r="9" fill="#FF5A1F"/>
+  <circle cx="358" cy="301" r="9" fill="#D8FF3E"/>
+  <circle cx="386" cy="301" r="9" fill="#2C4BFF"/>
+  <text x="420" y="308" font-family="Courier New, monospace" font-size="18" font-weight="700" fill="#F4F0E6">untitled-design.matty</text>
+  <rect x="300" y="326" width="66" height="430" fill="#11100D"/>
+  <rect x="320" y="352" width="26" height="26" fill="#F4F0E6"/>
+  <circle cx="333" cy="412" r="14" fill="none" stroke="#F4F0E6" stroke-width="5"/>
+  <text x="322" y="474" font-family="Arial Black, Helvetica, sans-serif" font-size="24" font-weight="900" fill="#F4F0E6">T</text>
+  <path d="M320 512 H346 M320 524 H338" stroke="#F4F0E6" stroke-width="5"/>
+  <path d="M320 570 L346 570 M333 557 V583" stroke="#D8FF3E" stroke-width="5"/>
+  <g stroke="#F4F0E6" stroke-width="4" opacity=".2">
+    <path d="M400 400H1050M400 490H1050M400 580H1050M400 670H1050"/>
+    <path d="M460 340V730M550 340V730M640 340V730M730 340V730M820 340V730M910 340V730M1000 340V730"/>
+  </g>
+  <circle cx="625" cy="545" r="132" fill="#11100D"/>
+  <circle cx="600" cy="520" r="132" fill="#FF5A1F" stroke="#11100D" stroke-width="6"/>
+  <rect x="438" y="358" width="324" height="324" fill="none" stroke="#2C4BFF" stroke-width="5" stroke-dasharray="12 9"/>
+  <g fill="#F4F0E6" stroke="#2C4BFF" stroke-width="4">
+    <rect x="430" y="350" width="16" height="16"/>
+    <rect x="754" y="350" width="16" height="16"/>
+    <rect x="430" y="674" width="16" height="16"/>
+    <rect x="754" y="674" width="16" height="16"/>
+  </g>
+  <rect x="436" y="316" width="150" height="34" fill="#2C4BFF"/>
+  <text x="448" y="339" font-family="Courier New, monospace" font-size="16" font-weight="700" fill="#F4F0E6">CIRCLE / 264PX</text>
+  <g transform="translate(925 420) rotate(-8)">
+    <path d="M0 -62 L16 -16 L62 0 L16 16 L0 62 L-16 16 L-62 0 L-16 -16 Z" fill="#D8FF3E" stroke="#11100D" stroke-width="5"/>
+  </g>
+  <rect x="800" y="575" width="200" height="86" fill="#2C4BFF" stroke="#11100D" stroke-width="5"/>
+  <text x="822" y="627" font-family="Arial Black, Helvetica, sans-serif" font-size="27" font-weight="900" letter-spacing="-1" fill="#F4F0E6">MAKE IT</text>
+  <path d="M780 690 L780 746 L804 724 L820 760 L838 752 L820 716 L850 712 Z" fill="#11100D" stroke="#F4F0E6" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="0" y="810" width="1200" height="90" fill="#11100D"/>
+  <text x="64" y="864" font-family="Courier New, monospace" font-size="21" font-weight="700" letter-spacing="2" fill="#F4F0E6">TEMPLATES / CANVAS / PNG + PDF EXPORT</text>
+  <text x="944" y="864" font-family="Courier New, monospace" font-size="21" font-weight="700" letter-spacing="2" fill="#D8FF3E">LIVE DEMO</text>
+  <rect x="0" y="0" width="1200" height="900" fill="none" stroke="#11100D" stroke-width="4"/>
+</svg>
