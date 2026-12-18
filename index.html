@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of [YOUR NAME].">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0e0e0c">
+  <title>EPOCH — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner" id="site-header"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title"></section>
+    <div class="ticker" id="ticker" aria-hidden="true"></div>
+    <section class="section work" id="work" aria-labelledby="work-title"></section>
+    <section class="section about" id="about" aria-labelledby="about-title"></section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title"></section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-top">
+        <span class="dialog-kicker" id="dialog-kicker"></span>
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close project">×</button>
+      </div>
+      <div class="dialog-body" id="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">This portfolio needs JavaScript to show its content. Enable JavaScript and reload.</p>
+  </noscript>
+
+  <script src="content.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

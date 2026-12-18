@@ -1,0 +1,7 @@
+backup/
+checks/
+server.mjs
+README.md
+package.json
+package-lock.json
+node_modules/
