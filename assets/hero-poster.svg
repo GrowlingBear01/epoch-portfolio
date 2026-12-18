@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1080" role="img" aria-labelledby="title desc">
+  <title id="title">EPOCH technical pipeline poster</title>
+  <desc id="desc">Dark poster with a blueprint grid, a four-step machine learning pipeline diagram, metric readouts and the word EPOCH.</desc>
+  <rect width="900" height="1080" fill="#141412"/>
+  <g stroke="#F2EEE2" stroke-width="1" opacity=".12">
+    <path d="M0 90H900M0 180H900M0 270H900M0 360H900M0 450H900M0 540H900M0 630H900M0 720H900M0 810H900M0 900H900M0 990H900"/>
+    <path d="M90 0V1080M180 0V1080M270 0V1080M360 0V1080M450 0V1080M540 0V1080M630 0V1080M720 0V1080M810 0V1080"/>
+  </g>
+
+  <text x="54" y="70" font-family="Courier New, monospace" font-size="20" font-weight="700" letter-spacing="3" fill="#D8FF3E">FIG. 01 / PIPELINE OVERVIEW</text>
+  <text x="54" y="104" font-family="Courier New, monospace" font-size="17" font-weight="700" letter-spacing="2" fill="#A9A494">DATA → MODEL → EVAL → SHIP</text>
+
+  <g font-family="Courier New, monospace" font-weight="700">
+    <g>
+      <rect x="60" y="160" width="240" height="104" fill="#1D1D18" stroke="#F2EEE2" stroke-width="3"/>
+      <text x="80" y="196" font-size="15" letter-spacing="2" fill="#FF5A1F">01 / INPUT</text>
+      <text x="80" y="228" font-size="22" fill="#F2EEE2">54K+ IMAGES</text>
+      <text x="80" y="250" font-size="14" fill="#A9A494">38 PLANT CLASSES</text>
+    </g>
+    <path d="M300 212 H360 M348 200 L362 212 L348 224" fill="none" stroke="#D8FF3E" stroke-width="4"/>
+
+    <g>
+      <rect x="368" y="160" width="232" height="104" fill="#2C4BFF"/>
+      <text x="388" y="196" font-size="15" letter-spacing="2" fill="#D8FF3E">02 / DETECT</text>
+      <text x="388" y="228" font-size="22" fill="#F2EEE2">YOLOv11n</text>
+      <text x="388" y="250" font-size="14" fill="#C9CFFF">LEAF BOUNDING BOX</text>
+    </g>
+    <g>
+      <rect x="60" y="320" width="240" height="104" fill="#1D1D18" stroke="#F2EEE2" stroke-width="3"/>
+      <text x="80" y="356" font-size="15" letter-spacing="2" fill="#FF5A1F">03 / CLASSIFY</text>
+      <text x="80" y="388" font-size="21" fill="#F2EEE2">EfficientNet-B0</text>
+      <text x="80" y="410" font-size="14" fill="#A9A494">TRANSFER LEARNING</text>
+    </g>
+    <g>
+      <rect x="368" y="320" width="232" height="104" fill="#D8FF3E"/>
+      <text x="388" y="356" font-size="15" letter-spacing="2" fill="#141412">04 / ADVISE</text>
+      <text x="388" y="388" font-size="22" fill="#141412">GEMINI LAYER</text>
+      <text x="388" y="410" font-size="14" fill="#3D3A33">TREAT / PREVENT</text>
+    </g>
+
+    <path d="M184 264 V312 M172 300 L184 314 L196 300" fill="none" stroke="#D8FF3E" stroke-width="4"/>
+    <path d="M300 372 H360 M348 360 L362 372 L348 384" fill="none" stroke="#D8FF3E" stroke-width="4"/>
+    <path d="M484 264 V312 M472 300 L484 314 L496 300" fill="none" stroke="#D8FF3E" stroke-width="4"/>
+  </g>
+
+  <g font-family="Courier New, monospace" font-weight="700">
+    <rect x="60" y="480" width="540" height="80" fill="#141412" stroke="#F2EEE2" stroke-width="3"/>
+    <text x="82" y="514" font-size="15" letter-spacing="2" fill="#A9A494">TEST ACCURACY / PLANTVILLAGE BENCHMARK</text>
+    <text x="82" y="544" font-size="30" fill="#D8FF3E">90.74%</text>
+    <rect x="300" y="524" width="270" height="14" fill="none" stroke="#A9A494" stroke-width="2"/>
+    <rect x="302" y="526" width="243" height="10" fill="#FF5A1F"/>
+  </g>
+
+  <g transform="translate(680 210)">
+    <rect x="0" y="0" width="170" height="230" fill="#1D1D18" stroke="#F2EEE2" stroke-width="3"/>
+    <text x="16" y="30" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">STACK</text>
+    <path d="M16 44 H154" stroke="#F2EEE2" stroke-width="1.5" opacity=".4"/>
+    <text x="16" y="74" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#F2EEE2">PYTHON</text>
+    <text x="16" y="100" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#F2EEE2">REACT</text>
+    <text x="16" y="126" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#F2EEE2">FASTAPI</text>
+    <text x="16" y="152" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#F2EEE2">DOCKER</text>
+    <text x="16" y="178" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#F2EEE2">MONGODB</text>
+    <text x="16" y="204" font-family="Courier New, monospace" font-size="14" font-weight="700" fill="#FF5A1F">SQL / GIT</text>
+  </g>
+
+  <rect x="0" y="940" width="900" height="140" fill="#0E0E0C"/>
+  <path d="M0 940 H900" stroke="#D8FF3E" stroke-width="4"/>
+  <text x="48" y="1022" font-family="Courier New, monospace" font-size="92" font-weight="700" letter-spacing="-2" fill="#F2EEE2">EPOCH</text>
+  <text x="52" y="1056" font-family="Courier New, monospace" font-size="18" font-weight="700" letter-spacing="3" fill="#D8FF3E">TRAIN / BUILD / SHIP — 2026</text>
+</svg>

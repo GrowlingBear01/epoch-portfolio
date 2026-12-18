@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">CropSafe Advisor project visual</title>
+  <desc id="desc">Abstract poster with a green leaf inside a detection box, an orange sun and bold typography.</desc>
+  <rect width="1200" height="900" fill="#F4F0E6"/>
+  <g stroke="#11100D" stroke-width="2" opacity=".14">
+    <path d="M0 150H1200M0 300H1200M0 450H1200M0 600H1200M0 750H1200"/>
+    <path d="M150 0V900M300 0V900M450 0V900M600 0V900M750 0V900M900 0V900M1050 0V900"/>
+  </g>
+  <circle cx="890" cy="320" r="220" fill="#11100D"/>
+  <circle cx="865" cy="295" r="220" fill="#FF5A1F"/>
+  <rect x="64" y="58" width="400" height="46" fill="#11100D"/>
+  <text x="82" y="87" font-family="Courier New, monospace" font-size="19" font-weight="700" letter-spacing="2.5" fill="#D8FF3E">CROPSAFE / PROTOTYPE</text>
+  <path d="M360 660 C 190 600, 160 390, 300 230 C 460 300, 520 500, 360 660 Z" fill="#D8FF3E" stroke="#11100D" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M360 660 C 340 540, 315 430, 300 230" fill="none" stroke="#11100D" stroke-width="7"/>
+  <path d="M330 500 L 235 430 M 315 400 L 230 330 M 350 560 L 455 490 M 330 460 L 440 390" fill="none" stroke="#11100D" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="400" cy="380" r="22" fill="#FF5A1F" stroke="#11100D" stroke-width="5"/>
+  <circle cx="270" cy="520" r="15" fill="#FF5A1F" stroke="#11100D" stroke-width="5"/>
+  <circle cx="420" cy="560" r="12" fill="#FF5A1F" stroke="#11100D" stroke-width="5"/>
+  <g fill="none" stroke="#2C4BFF" stroke-width="6">
+    <path d="M140 260 V200 H220"/>
+    <path d="M460 200 H540 V260"/>
+    <path d="M140 580 V660 H220"/>
+    <path d="M460 660 H540 V580"/>
+  </g>
+  <rect x="140" y="166" width="166" height="34" fill="#2C4BFF"/>
+  <text x="152" y="189" font-family="Courier New, monospace" font-size="16" font-weight="700" letter-spacing="1" fill="#F4F0E6">LEAF / 0.98</text>
+  <text x="620" y="410" font-family="Arial Black, Helvetica, sans-serif" font-size="78" font-weight="900" letter-spacing="-4" fill="#11100D">DETECT</text>
+  <text x="620" y="490" font-family="Arial Black, Helvetica, sans-serif" font-size="78" font-weight="900" letter-spacing="-4" fill="#11100D">CLASSIFY</text>
+  <text x="620" y="610" font-family="Georgia, Times New Roman, serif" font-size="104" font-style="italic" font-weight="700" letter-spacing="-4" fill="#2C4BFF">Advise.</text>
+  <rect x="0" y="800" width="1200" height="100" fill="#11100D"/>
+  <text x="64" y="862" font-family="Courier New, monospace" font-size="22" font-weight="700" letter-spacing="2" fill="#D8FF3E">90.74% TEST ACCURACY · PLANTVILLAGE BENCHMARK</text>
+  <rect x="0" y="0" width="1200" height="900" fill="none" stroke="#11100D" stroke-width="4"/>
+</svg>
