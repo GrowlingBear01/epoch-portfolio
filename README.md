@@ -1,4 +1,4 @@
-# EPOCH — Nishant Kumar's portfolio
+# EPOCH —Portfolio
 
 A responsive personal portfolio with a dark technical look. It uses plain HTML, CSS and JavaScript. It has no dependencies and no tracking.
 
